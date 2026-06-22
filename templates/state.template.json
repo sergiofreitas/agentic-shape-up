@@ -1,0 +1,21 @@
+{
+  "cycle": "Cycle 1",
+  "started_at": "2026-06-21T00:00:00Z",
+  "pitches": {
+    "pitch-example": {
+      "status": "SHAPING",
+      "mode": "HYBRID",
+      "budget_usd": 20.00,
+      "spent_usd": 0.00,
+      "appetite_time": "3 days",
+      "git": {
+        "branch": null,
+        "worktree_path": null,
+        "last_commit": null,
+        "commits": 0
+      },
+      "hill_chart": {},
+      "last_updated": "2026-06-21T00:00:00Z"
+    }
+  }
+}
