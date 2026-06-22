@@ -1,0 +1,13 @@
+{
+  "name": "shape-up",
+  "description": "Agentic Shape Up framework — TDD + BDD methodology with phase-specific agents (Shaping → Betting → Building → Validating → Done). Orchestrates pitches through a structured state machine with budget tracking and hill charts.",
+  "version": "4.1.0",
+  "author": {
+    "name": "Sérgio Freitas"
+  },
+  "homepage": "https://github.com/sergiofreitas/agentic-shape-up",
+  "repository": "https://github.com/sergiofreitas/agentic-shape-up",
+  "license": "MIT",
+  "keywords": ["shape-up", "tdd", "bdd", "software-methodology", "project-management", "agentic"],
+  "category": "project-management"
+}
